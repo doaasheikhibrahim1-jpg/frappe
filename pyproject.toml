@@ -1,9 +1,9 @@
 [project]
 name = "my_app"
 authors = [
-    { name = "dd", email = "cc@gmail.com"}
+    { name = "fff", email = "vv@gmail.com"}
 ]
-description = "bb"
+description = "fff"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

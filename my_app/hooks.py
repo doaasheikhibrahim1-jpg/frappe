@@ -1,8 +1,8 @@
 app_name = "my_app"
-app_title = "AppNew"
-app_publisher = "dd"
-app_description = "bb"
-app_email = "cc@gmail.com"
+app_title = "ggg"
+app_publisher = "fff"
+app_description = "fff"
+app_email = "vv@gmail.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "my_app",
 # 		"logo": "/assets/my_app/logo.png",
-# 		"title": "AppNew",
+# 		"title": "ggg",
 # 		"route": "/my_app",
 # 		"has_permission": "my_app.api.permission.has_app_permission"
 # 	}
